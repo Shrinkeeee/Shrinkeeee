@@ -34,7 +34,7 @@ Here are the languages and technologies I work with:
 
 | Project | Description | Technologies | Link |
 | :--- | :--- | :--- | :--- |
-| **[2026-2-grupo-147](https://github.com/Shrinkeeee/2026-2-grupo-147)** | backend of a book marketplace: ratings, trade request, calendar, transaction log, ratings log and notifications | `Ruby on Rails`, `Python`, `Docker`, `PostgreSQL` | [View Repo](https://github.com/Shrinkeeee/2026-2-grupo-147) |
+| **[2026-2-grupo-147](https://github.com/Shrinkeeee/2026-2-grupo-147)** | backend of a book marketplace: ratings, trade request, calendar, transaction log, ratings log and notifications | `Ruby on Rails`, `HTML`, `Docker`, `PostgreSQL` | [View Repo](https://github.com/Shrinkeeee/2026-2-grupo-147) |
 
 
 ---
