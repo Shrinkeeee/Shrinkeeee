@@ -6,8 +6,8 @@
 
 ### About Me
 
-- Third-year student at the Pontificia Universidad Católica (PUC).
-- Currently expanding my knowledge in software development, data structures, and web technologies.
+- Third-year student at the Pontificia Universidad Católica de Chile (PUC).
+- Currently expanding my knowledge in software development, data structures, and web technologies, distributed systems.
 - Open to interships and collaborations.
 
 ---
