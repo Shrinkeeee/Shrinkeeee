@@ -4,7 +4,7 @@
 
 </div>
 
-## About Me
+### About Me
 
 - Third-year student at the Pontificia Universidad Católica (PUC).
 - Currently expanding my knowledge in software development, data structures, and web technologies.
@@ -12,7 +12,7 @@
 
 ---
 
-## Languages & Technologies
+### Languages & Technologies
 
 Here are the languages and technologies I work with:
 
@@ -30,7 +30,7 @@ Here are the languages and technologies I work with:
 
 ---
 
-## Projects
+### Projects
 
 | Project | Description | Technologies | Link |
 | :--- | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ Here are the languages and technologies I work with:
 
 ---
 
-## How to reach me
+### How to reach me
 
 <p>
   <a href="https://github.com/Shrinkeeee" target="_blank"><img src="https://img.shields.io/badge/shrinkeeee-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
