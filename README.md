@@ -42,7 +42,7 @@ Here are the languages and technologies I work with:
 ## How to reach me
 
 <p>
-  <a href="https://github.com/Shrinkeeeee" target="_blank">
+  <a href="https://github.com/Shrinkeeee" target="_blank">
     <img src="https://img.shields.io/badge/shrinkeeee-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:sebatineoflores@gmail.com" target="_blank">
@@ -55,6 +55,6 @@ Here are the languages and technologies I work with:
 
 <div align="center">
 
-### Spanish (native) English(advanced)
+### Spanish(native) English(advanced)
 
 </div>
