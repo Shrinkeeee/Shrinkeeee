@@ -42,12 +42,8 @@ Here are the languages and technologies I work with:
 ## How to reach me
 
 <p>
-  <a href="https://github.com/Shrinkeeee" target="_blank">
-    <img src="https://img.shields.io/badge/shrinkeeee-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:sebatineoflores@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Sebatineoflores@gail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="https://github.com/Shrinkeeee" target="_blank"><img src="https://img.shields.io/badge/shrinkeeee-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:sebatineoflores@gmail.com" target="_blank"><img src="https://img.shields.io/badge/sebatineoflores@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 
