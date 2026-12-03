@@ -8,7 +8,7 @@
 
 - Third-year student at the Pontificia Universidad Católica de Chile (PUC).
 - Currently expanding my knowledge in software development, data structures, and web technologies, distributed systems.
-- Open to interships and collaborations.
+- Open to internships and collaborations.
 
 ---
 
